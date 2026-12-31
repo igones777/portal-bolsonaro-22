@@ -151,5 +151,125 @@
     "credito": "Roque de Sá / Agência Senado",
     "licenca": "by/2.0",
     "fonte": "https://commons.wikimedia.org/wiki/File:Entrevista_-_Ex-presidente_da_Rep%C3%BAblica_Jair_Bolsonaro_%2854411177982%29.jpg"
+  },
+  {
+    "id": 40,
+    "categoria": "Momentos históricos",
+    "data": "07/11/2018",
+    "legenda": "Transição de governo entre Michel Temer e Jair Bolsonaro",
+    "credito": "Alan Santos / PR",
+    "licenca": "by/2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Encontro_entre_Presidente_Temer_e_Presidente_eleito_Bolsonaro_2.jpg",
+    "previa": true
+  },
+  {
+    "id": 41,
+    "categoria": "Campanhas eleitorais",
+    "data": "10/12/2018",
+    "legenda": "Diplomação de Jair Bolsonaro após a vitória no segundo turno",
+    "credito": "J. Batista / Câmara dos Deputados",
+    "licenca": "by/3.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Bolsonaro_%C3%A9_diplomado_presidente.jpg",
+    "previa": true
+  },
+  {
+    "id": 42,
+    "categoria": "Presidência da República",
+    "data": "01/01/2019",
+    "legenda": "Equipe de governo na cerimônia de posse",
+    "credito": "Roque de Sá / Agência Senado",
+    "licenca": "by/2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Equipe_de_Governo_de_Jair_Bolsonaro.jpg",
+    "previa": true
+  },
+  {
+    "id": 43,
+    "categoria": "Encontros internacionais",
+    "data": "23/03/2019",
+    "legenda": "Declaração à imprensa com Sebastián Piñera em Santiago, Chile",
+    "credito": "Marcos Corrêa / PR",
+    "licenca": "by/2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:2019_Declara%C3%A7%C3%A3o_%C3%A0_imprensa_-_Bolsonaro_e_Pi%C3%B1era.jpg",
+    "previa": true
+  },
+  {
+    "id": 44,
+    "categoria": "Encontros internacionais",
+    "data": "24/09/2019",
+    "legenda": "Abertura do debate geral da ONU em Nova York",
+    "credito": "Alan Santos / PR",
+    "licenca": "by/2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Discurso_Bolsonaro_Assembl%C3%A9ia_Geral_das_Na%C3%A7%C3%B5es_Unidas_%28cropped_2%29.jpg",
+    "previa": true
+  },
+  {
+    "id": 45,
+    "categoria": "Encontros internacionais",
+    "data": "25/10/2021",
+    "legenda": "Almoço na Embaixada da Arábia Saudita em Brasília",
+    "credito": "Alan Santos / PR",
+    "licenca": "by/2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:25_10_2021_Almo%C3%A7o_na_Embaixada_da_Ar%C3%A1bia_Saudita_%2851630742027%29.jpg",
+    "previa": true
+  },
+  {
+    "id": 46,
+    "categoria": "Campanhas eleitorais",
+    "data": "07/10/2018",
+    "legenda": "Manifestação de apoiadores de Bolsonaro em Londres",
+    "credito": "R4vi",
+    "licenca": "by-sa/2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Protesto_pr%C3%B3-Bolsonaro_em_Londres.jpg",
+    "previa": true
+  },
+  {
+    "id": 47,
+    "categoria": "Campanhas eleitorais",
+    "data": "15/06/2022",
+    "legenda": "Outdoor de apoio a Bolsonaro em Ilhéus, Bahia, antes do início oficial da campanha",
+    "credito": "Ixocactus",
+    "licenca": "by-sa/4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Bolsominions_em_Ilh%C3%A9us_02.jpg",
+    "previa": true
+  },
+  {
+    "id": 48,
+    "categoria": "Eventos e manifestações",
+    "data": "07/09/2022",
+    "legenda": "Desfile do Bicentenário da Independência em Brasília",
+    "credito": "Alan Santos / PR",
+    "licenca": "by/2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:2022-09-07_Desfile_C%C3%ADvico-Militar_por_ocasi%C3%A3o_das_Comemora%C3%A7%C3%B5es_do_Bicenten%C3%A1rio_da_Independ%C3%AAncia_do_Brasil_-_52341366768_%28cropped%29.jpg",
+    "previa": true
+  },
+  {
+    "id": 49,
+    "categoria": "Campanhas eleitorais",
+    "data": "16/10/2022",
+    "legenda": "Registro da campanha de Lula no debate do segundo turno na Band",
+    "credito": "Ricardo Stuckert / Lula Oficial",
+    "licenca": "by-sa/4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:16.10.2022-Lula_no_debate_da_Band%2C_Cultura%2C_Folha_e_UOL_-_52434035198.jpg",
+    "previa": true
+  },
+  {
+    "id": 50,
+    "categoria": "Presidência da República",
+    "data": "25/03/2020",
+    "legenda": "Videoconferência com governadores do Sudeste sobre a pandemia, conforme a legenda da Presidência",
+    "credito": "Marcos Corrêa / PR",
+    "licenca": "by/2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Bras%C3%ADlia_-_Jair_Bolsonaro%2C_durante_videoconfer%C3%AAncia_com_Governadores_do_Sudeste%2C_tratam_assuntos_sobre_a_pandemia_de_Covid-19.jpg",
+    "previa": true
+  },
+  {
+    "id": 51,
+    "categoria": "Viagens pelo Brasil",
+    "data": "02/05/2019",
+    "legenda": "Em São Paulo, Bolsonaro concede entrevista a Silvio Santos",
+    "credito": "Alan Santos / PR",
+    "licenca": "by/2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Jair_Bolsonaro_e_Silvio_Santos_em_2019.jpg",
+    "previa": true
   }
 ]

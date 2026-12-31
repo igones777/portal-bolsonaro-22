@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Portal Bolsonaro 22 · Boletim</title>
+  <link>https://igones777.github.io/portal-bolsonaro-22/</link>
+  <atom:link href="https://igones777.github.io/portal-bolsonaro-22/boletim.xml" rel="self" type="application/rss+xml"/>
+  <description>Novidades do acervo político e histórico independente.</description>
+  <language>pt-BR</language>
+  <item>
+   <title>Edição 01 · O acervo em números</title>
+   <link>https://igones777.github.io/portal-bolsonaro-22/#boletim</link>
+   <guid isPermaLink="false">portal-bolsonaro-22-edicao-01</guid>
+   <description>Compare as eleições presidenciais de 2018 e 2022 com dados do TSE, consulte a equipe da Presidência e explore o mapa das 27 unidades federativas.</description>
+  </item>
+ </channel>
+</rss>

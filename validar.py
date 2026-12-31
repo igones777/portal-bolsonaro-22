@@ -36,7 +36,10 @@ for v in videos:
     if v['youtube']:
         assert re.fullmatch(r'[\w-]{11}',v['youtube'],re.ASCII)
     else:
-        endereco(v['miniatura'])
+        if v['miniatura'].startswith('mini/'):
+            assert (base / v['miniatura']).is_file()
+        else:
+            endereco(v['miniatura'])
     chave = v['youtube'] or v['fonte']
     assert chave not in chaves
     chaves.add(chave)
@@ -47,3 +50,23 @@ for p in deputados:
     assert p['nome'] and len(p['siglaUf']) == 2
 for arquivo in ('historia','fotos','videos','bancada'):
     print(arquivo, len(dados(arquivo)))
+from xml.etree import ElementTree as ET
+ET.parse(base/'boletim.xml')
+for k in ('imprensa','documentos','frases','equipe'):
+    for x in dados(k):
+        assert x['data'] and x['titulo']
+        endereco(x['fonte'])
+ufs=dados('estados')
+geo=json.loads((base/'dados/brasil.geojson').read_text())
+assert {f['properties']['codarea'] for f in geo['features']}=={x['codigo'] for x in ufs.values()}
+assert len(ufs)==27
+for x in ufs.values():
+    assert len(x['senado'])==3
+    assert all(p[2] in x['biografias'] for p in x['senado'])
+    endereco(x['site'])
+for ano, locais in dados('resultados').items():
+    assert set(locais)==set(ufs)|{'ZZ','BR'}
+    for turno,totais in locais['BR'].items():
+        for nome,votos in totais.items():
+            assert votos==sum(r[turno].get(nome,0) for uf,r in locais.items() if uf!='BR')
+print('Mapa e eleições conferidos.')

@@ -65,10 +65,13 @@ summary{display:grid;grid-template-columns:1fr auto;gap:9px}summary b{grid-colum
 }
 </style>
 <link rel="stylesheet" href="portal.css">
+<link rel="stylesheet" href="arquivo.css">
+<link rel="alternate" type="application/rss+xml" title="Boletim do Portal Bolsonaro 22" href="boletim.xml">
+<script defer src="arquivo.js"></script>
 <script defer src="portal.js"></script>
-<body id="inicio"><header><a class="brand" href="#inicio"><svg width="43" height="32" viewBox="0 0 44 32" aria-hidden="true"><rect width="44" height="32" rx="3" fill="#12533f"/><path fill="#f5cf59" d="M3 16 22 3 41 16 22 29Z"/><circle cx="22" cy="16" r="8" fill="#143a50"/><path d="M15 13Q22 12 29 19" stroke="white" fill="none"/></svg>Portal Bolsonaro 22</a>
+<body id="inicio"><span id="aviso" class="sr" role="status"></span><header><a class="brand" href="#inicio"><svg width="43" height="32" viewBox="0 0 44 32" aria-hidden="true"><rect width="44" height="32" rx="3" fill="#12533f"/><path fill="#f5cf59" d="M3 16 22 3 41 16 22 29Z"/><circle cx="22" cy="16" r="8" fill="#143a50"/><path d="M15 13Q22 12 29 19" stroke="white" fill="none"/></svg>Portal Bolsonaro 22</a>
 <button id="menu" aria-controls="nav" aria-expanded="false">Menu ☰</button>
-<nav id="nav"><a href="#bio">Biografia</a><a href="#tempo">Linha do tempo</a><a href="#noticias">Notícias</a><a href="#familia">Família</a><a href="#bancada">PL</a><a href="#galeria">Galeria</a><a href="#debates">Debates</a><a href="#videos">Biblioteca de Vídeos</a><a href="#fontes">Fontes</a></nav></header>
+<nav id="nav"><a href="#bio">Biografia</a><a href="#tempo">Linha do tempo</a><a href="#noticias">Notícias</a><a href="#familia">Família</a><a href="#bancada">PL</a><a href="#galeria">Galeria</a><a href="#debates">Debates</a><a href="#videos">Biblioteca de Vídeos</a><a href="#fontes">Fontes</a><a href="#buscar" class="atalhos">Buscar</a><a href="#favoritos" aria-label="Favoritos">☆</a><a href="#acervo" class="atalhos">Acervo ↓</a></nav></header>
 <main>
 <section id="bio"><div><small>38º presidente do Brasil</small>
 <h1><i>Jair</i><br>Bolsonaro</h1>
@@ -83,8 +86,12 @@ summary{display:grid;grid-template-columns:1fr auto;gap:9px}summary b{grid-colum
 <a class="capa" href="#flavio"><img loading="lazy" src="mini/F2.jpg" alt="Flávio Bolsonaro no Senado"><div><small>Perfil</small><h3>Flávio Bolsonaro →</h3></div></a>
 <a class="capa" href="#bancada"><img loading="lazy" src="mini/J10.jpg" alt="Posse presidencial no Congresso"><div><small>Câmara dos Deputados</small><h3>Bancada do PL →</h3></div></a>
 </div></div>
+<article id="acervo" class="area"><small>Portal Bolsonaro 22</small><h2>Arquivo digital</h2>
+<div id="indice"></div>
+<div id="painel" hidden><h3 id="secao"></h3><div id="descricao"></div><div class="filtros" id="controle"></div><div id="resultado"></div></div>
+</article>
 <article id="noticias" class="area"><small>Política brasileira</small><h2>Notícias e destaques</h2>
-<div class="filtros" id="temas"></div><div id="manchetes" class="grid"></div><p id="feed" class="nota"></p></article>
+<a href="#imprensa">Consultar o arquivo histórico de notícias →</a><div class="filtros" id="temas"></div><div id="manchetes" class="grid"></div><p id="feed" class="nota"></p></article>
 <article id="tempo"><small>1955 — 2026</small><h2>Linha do tempo</h2>
 <div class="filtros"><button id="longa" aria-pressed="false">História ilustrada</button><button id="curta" aria-pressed="true">Resumo original</button><select aria-label="Período histórico" id="fase" hidden></select></div>
 <div id="cronologia" hidden></div><div id="resumo">
@@ -97,12 +104,12 @@ summary{display:grid;grid-template-columns:1fr auto;gap:9px}summary b{grid-colum
 <details><summary><b>2023–2025</b>Decisões do TSE e do STF</summary><p>Em junho de 2023, o Tribunal Superior Eleitoral declarou Bolsonaro inelegível por oito anos a partir das eleições de 2022. O tribunal reconheceu abuso de poder político e uso indevido dos meios de comunicação em uma reunião com embaixadores na qual Bolsonaro questionou, sem provas, a segurança das urnas eletrônicas.</p><p>Em outro processo, em setembro de 2025, a Primeira Turma do Supremo Tribunal Federal condenou Bolsonaro a 27 anos e três meses de prisão por cinco crimes, entre eles tentativa de golpe de Estado e tentativa de abolição violenta do Estado Democrático de Direito. Bolsonaro negou ter planejado um golpe.</p></details>
 </div></article>
 <article id="galeria" class="area"><small>Acervo fotográfico</small><h2>Galeria de fotografias</h2>
-<div class="filtros" id="categorias"></div><div class="grid" id="album"></div></article>
+<select aria-label="Ano da fotografia" id="anoFoto"></select><div class="filtros" id="categorias"></div><div class="grid" id="album"></div></article>
 <article id="debates" class="area escuro"><small>Eleições presidenciais</small><h2>Arquivo de Debates</h2>
 <p>Os encontros de Jair Bolsonaro na televisão, organizados por eleição e turno. As datas indicam a noite de início de cada transmissão. A TV Gazeta realizou seu debate de 2018 em 9 de setembro, três dias depois do atentado em Juiz de Fora. <a href="https://www.poder360.com.br/eleicoes/com-bolsonaro-ausente-atentado-e-destaque-no-debate-na-tv-gazeta/">Bolsonaro não participou</a>.</p>
 <div id="eleicoes" class="filtros"></div><div id="arquivo"></div><a class="atalho" href="#videos">Ver toda a biblioteca ↓</a></article>
 <article id="videos" class="area"><small>Acervo audiovisual</small><h2>Biblioteca de Vídeos</h2>
-<div class="filtros"><input id="busca" type="search" placeholder="Pesquisar vídeos ou emissoras" aria-label="Pesquisar vídeos"><select id="categoria" aria-label="Categoria do vídeo"></select><select id="ano" aria-label="Ano do vídeo"></select><select id="tipo" aria-label="Tipo de conteúdo"></select><button id="limpar">Limpar filtros</button></div>
+<div class="filtros"><a href="#entrevistas">Entrevistas e podcasts →</a><input id="busca" type="search" placeholder="Pesquisar vídeos ou emissoras" aria-label="Pesquisar vídeos"><select id="categoria" aria-label="Categoria do vídeo"></select><select id="ano" aria-label="Ano do vídeo"></select><select id="tipo" aria-label="Tipo de conteúdo"></select><button id="limpar">Limpar filtros</button></div>
 <div class="nota" id="contagem" aria-live="polite"></div><div class="grid" id="filmes"></div><button class="mais" id="mais">Mostrar mais vídeos ↓</button></article>
 <article id="familia" class="area"><small>Biografias</small><h2>Família Bolsonaro</h2>
 <p>Flávio, Carlos e Eduardo são filhos de Jair Bolsonaro e Rogéria Nantes. Jair também é pai de Jair Renan, com Ana Cristina Valle, e de Laura, com Michelle Bolsonaro. Os perfis a seguir acompanham a atuação pública da família.</p>
@@ -119,6 +126,10 @@ summary{display:grid;grid-template-columns:1fr auto;gap:9px}summary b{grid-colum
 <a href="https://dadosabertos.camara.leg.br/">Dados Abertos · Proposições e perfis</a>
 <a href="https://www.camara.leg.br/noticias/rss/ultimas-noticias">Agência Câmara · Últimas notícias</a>
 <a href="https://www12.senado.leg.br/tv">TV Senado · Acervo audiovisual</a>
+<a href="https://servicodados.ibge.gov.br/api/docs/malhas?versao=3">IBGE · Limites estaduais simplificados do mapa</a>
+<a href="https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json">Senado Federal · Parlamentares em exercício</a>
+<a href="https://pt.wikipedia.org/wiki/Lista_de_governadores_das_unidades_federativas_do_Brasil">Governadores · Lista e referências por estado</a>
+<a href="#boletim">Assinar o boletim do portal</a>
 <div id="autores"></div>
 <a href="https://www.camara.leg.br/deputados/74847/biografia">Câmara dos Deputados · Biografia parlamentar</a>
 <a href="https://resultados.tse.jus.br/oficial/app/index.html#/eleicao/resultados">TSE · Resultados eleitorais</a>

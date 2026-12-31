@@ -1,0 +1,39 @@
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#nav{gap:clamp(10px,1.1vw,20px)}
+#nav .atalhos{font-weight:bold}
+#indice{display:grid;grid-template-columns:repeat(4,1fr);gap:0 24px}
+#indice a{padding:18px 0;display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--linha);text-decoration:none;font:21px Georgia}
+#indice a:after{content:'↘';font:18px Arial;color:#89651c}
+#indice a:hover,#indice a[aria-current=page]{text-decoration:underline}
+#painel{margin-top:28px;padding-top:24px;border-top:3px solid #d9aa30}
+#secao{font-size:clamp(32px,4vw,55px)}
+#resultado h4{font:normal 25px/1.12 Georgia;margin:14px 0}
+.registro{border-top:1px solid var(--linha);padding-top:14px}
+.registro a,.estrela{font-size:14px}
+.estrela{margin:10px 2px;padding:8px 11px;font-size:14px}
+#arquivo .estrela,#tempo .estrela{margin-left:8px}
+.estrela[aria-pressed=true]{background:var(--ouro);color:var(--verde)}
+#resultado .foto img{object-fit:contain;background:#e9e6dc}
+#resultado img.avatar,.retrato{width:140px}
+.retrato .foto img,img.avatar,.retrato img.senador{aspect-ratio:3/4;object-position:top}
+.retrato{font:12px/1.6 Arial}
+#resultado .registro p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+#resultado .registro p.completo{display:block}
+.mapa,.dupla{display:grid;grid-template-columns:1.35fr 1fr;gap:32px}
+.dupla{grid-template-columns:repeat(2,minmax(0,1fr))}
+#brasil{max-height:72vh;width:100%}
+#brasil path{stroke:#faf8ec;stroke-width:2;fill:#24624e}
+#brasil g{cursor:pointer}
+#brasil g:hover path,#brasil g:focus path{fill:#467d6c}
+#brasil g[aria-pressed=true] path{fill:#edc257;stroke:#103e32;stroke-width:2.5}
+#brasil text{font:bold 20px Arial;text-anchor:middle;dominant-baseline:middle;fill:white;stroke:#103e32;stroke-width:4px;paint-order:stroke}
+#brasil g[aria-pressed=true] text{fill:#103e32;stroke:#edc257}
+.pessoaMapa{display:inline-block;margin:3px 5px 3px 0;padding:9px 12px;font-size:15px}
+.voto{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;padding:14px 0;border-top:1px solid var(--linha);font-size:14px}
+.voto progress{width:100%;accent-color:var(--verde);height:12px}
+#resultado .grid .tag{overflow-wrap:anywhere}
+#aviso{pointer-events:none}
+#controle input,#controle select{min-height:45px}
+@media(min-width:1151px) and (max-width:1370px){#nav{font-size:13px;gap:10px}.brand{font-size:20px}}
+@media(max-width:1150px){#nav.aberto{max-height:65vh;overflow:auto}#indice{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){#indice{grid-template-columns:repeat(2,1fr);gap:0 16px}#indice a{font-size:17px}#indice a:after{font-size:15px}.mapa{grid-template-columns:1fr;gap:8px}.dupla{gap:14px}.voto{font-size:12px}.dupla p{font-size:15px}.dupla h4{font-size:21px!important}#controle select{flex:auto}#nav.aberto{row-gap:8px}}

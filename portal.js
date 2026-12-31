@@ -6,7 +6,12 @@ const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const unique=arr=>[...new Set(arr)];
 const external=(u,t)=>`<a target="_blank" rel="noopener" href="${esc(u)}">${esc(t)} ↗</a>`;
 const source=u=>external(u,new URL(u).hostname.replace(/^www\d*\./,''));
-const data=async name=>(await fetch('dados/'+name+'.json')).json();
+const cacheDados=new Map();
+function data(name){
+ if(!cacheDados.has(name))cacheDados.set(name,fetch('dados/'+name+'.json').then(r=>r.json()));
+ return cacheDados.get(name);
+}
+const ferramentas={};
 const options=(id,all,values)=>html(id,`<option value="">${all}</option>`+unique(values).map(v=>`<option>${esc(v)}</option>`).join(''));
 function tabs(id,labels,callback){
  html(id,labels.map((v,i)=>`<button aria-pressed="${i===0}">${esc(v)}</button>`).join(''));
@@ -45,20 +50,27 @@ const credits={};
 const captions={};
 function media(fotos,historia,familia,links){
  for(const f of fotos){
+  if(f.previa===false)small.delete('J'+f.id);else if(f.previa)small.add('J'+f.id);
   const k='J'+f.id;
   captions[k]=f.legenda;
   credits[k]=`${f.data} · ${external(f.fonte,f.credito)} · ${license(f.licenca)}`;
  }
  function figure(f){
-  return pic('J'+f.id,f.legenda)+`<div class="legenda"><strong>${f.legenda}</strong>${credits['J'+f.id]}</div>`;
+  return pic('J'+f.id,f.legenda)+`<div class="legenda"><strong>${f.legenda}</strong>${credits['J'+f.id]}</div>${salvar('foto:'+f.id)}`;
  }
+ options('anoFoto','Todos os anos',fotos.map(f=>f.data.slice(-4)).sort().reverse());
+ let cat='';
+ function album(){
+  html('album',fotos.filter(f=>(!cat||f.categoria===cat)&&f.data.endsWith(el('anoFoto').value)).map(f=>'<div>'+figure(f)+'</div>').join('')||'<p>Nenhuma foto desta categoria no ano escolhido.</p>');
+ }
+ el('anoFoto').onchange=album;
  tabs('categorias',['Todas',...unique(fotos.map(f=>f.categoria))],(c,i)=>{
-  html('album',fotos.filter(f=>!i||f.categoria===c).map(f=>`<div>${figure(f)}</div>`).join(''));
+  cat=i?c:"";album();
  });
  options('fase','Todos os períodos',historia.map(x=>x.periodo));
  function timeline(){
   const entries=historia.filter(x=>!el('fase').value||x.periodo===el('fase').value);
-  html('cronologia',entries.map((x,i)=>`<details ${i?'':'open'}><summary><b>${x.data}</b>${x.titulo}</summary><div class="evento"><div>${figure(fotos.find(f=>f.id===x.foto))}</div><div><p>${x.texto}</p>Fonte · ${source(x.fonte)}</div></div></details>`).join(''));
+  html('cronologia',entries.map((x,i)=>`<details ${i?'':'open'}><summary><b>${x.data}</b>${x.titulo}</summary><div class="evento"><div>${figure(fotos.find(f=>f.id===x.foto))}</div><div><p>${x.texto}</p>Fonte · ${source(x.fonte)} ${salvar('evento:'+x.titulo)}</div></div></details>`).join(''));
  }
  function mode(full){
   el('longa').setAttribute('aria-pressed',full);
@@ -66,6 +78,12 @@ function media(fotos,historia,familia,links){
   el('fase').hidden=el('cronologia').hidden=!full;
   el('resumo').hidden=full;
  }
+ ferramentas.evento=x=>{
+  el('fase').value='';timeline();mode(true);
+  const row=el('cronologia').children[historia.indexOf(x)];
+  [...el('cronologia').children].forEach(d=>d.open=d===row);
+  requestAnimationFrame(()=>row.scrollIntoView());
+ };
  el('longa').onclick=()=>mode(true);
  el('curta').onclick=()=>mode(false);
  el('fase').onchange=timeline;timeline();mode(true);
@@ -92,8 +110,8 @@ function library(videos){
   const attrs=v.youtube?`data-play="${n}"`:`href="${esc(v.fonte)}" target="_blank" rel="noopener"`;
   const tag=v.youtube?'button':'a';
   return `<div><${tag} class="assistir" ${attrs} aria-label="Assistir a ${esc(v.titulo)}"><img loading="lazy" alt="" src="${esc(thumb(v))}"><span>Foto de arquivo</span></${tag}>
-   <div class="tag">${date(v.data)} · ${esc(v.canal)} · ${v.tipo}</div><h3>${esc(v.titulo)}</h3><p>${esc(v.descricao)}</p>
-   <${tag} class="ver" ${attrs}>${label}</${tag}> ${external(v.fonte,'Fonte')}</div>`;
+   <div class="tag">${date(v.data)} · ${esc(v.canal)} · ${esc(v.tipo)}</div><h3>${esc(v.titulo)}</h3><p>${esc(v.descricao)}</p>
+   <${tag} class="ver" ${attrs}>${label}</${tag}> ${external(v.fonte,'Fonte')} ${salvar(chaveVideo(v))}</div>`;
  }
  document.addEventListener('error',e=>{
   const img=e.target;
@@ -109,6 +127,7 @@ function library(videos){
   const v=videos[n];
   show(v.titulo,`<iframe title="${esc(v.titulo)}" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen src="https://www.youtube-nocookie.com/embed/${v.youtube}?autoplay=1"></iframe><p>${date(v.data)} · ${v.canal} · ${esc(v.descricao)}</p>${external('https://www.youtube.com/watch?v='+v.youtube,'Abrir no YouTube')} · ${external(v.fonte,'Fonte da gravação')}`);
  });
+ ferramentas.card=card;
  const years=unique(debates.map(v=>v.data.slice(0,4))).sort().reverse();
  tabs('eleicoes',['Todas as eleições',...years],(year,i)=>{
   html('arquivo',years.filter(y=>!i||year===y).map(y=>`<h3 class="ano">${y}</h3><div class="grid">${debates.filter(v=>v.data.startsWith(y)).map(card).join('')}</div>`).join(''));
@@ -154,9 +173,9 @@ function parliament(base){
  el('nome').oninput=el('estado').onchange=()=>{limit=12;list()};
  el('limpapl').onclick=()=>{el('estado').value=el('nome').value='';limit=12;list()};
  el('maispl').onclick=()=>{limit+=12;list()};
- el('lista').onclick=async e=>{
-  const id=Number(e.target.closest('button')?.dataset.id);
-  const x=rows.find(x=>x.id===id);if(!x)return;
+ el('lista').onclick=e=>ferramentas.deputado(Number(e.target.closest('button')?.dataset.id));
+ ferramentas.deputado=async id=>{
+  const x=rows.find(x=>x.id===id)||stored.get(id);if(!x)return;
   const url='https://www.camara.leg.br/deputados/'+id;
   function bio(x){
    return `<strong>${esc(x.civil||x.nome)}</strong><br>PL · ${esc(x.siglaUf)} · Câmara dos Deputados<br>${esc([x.cidade,x.uf,x.ano].filter(Boolean).join(' · '))}<br>${esc([x.estudo,x.condicao].filter(Boolean).join(' · '))}`;
@@ -166,6 +185,7 @@ function parliament(base){
   }
   show(x.nome,`<div class="ficha">${photo(x)}<div id="bioPL">${bio(x)}</div></div>
    <p>${external(url+'/biografia','Biografia completa')} · ${external(url,'Atuação e votações')}</p>
+   <h3>Trajetória na Câmara</h3><p>${esc(x.historico?.join(' · ')||'Ver ficha oficial')} </p><p class="nota">Legislaturas e partidos com exercício registrado · ${external(api+'deputados/'+id+'/historico','Histórico oficial')}</p>
    <h3>Proposições</h3><div id="propostas">${props(x.propostas,'Acervo de 30/12/2026')}</div>`);
   const box=el('propostas'),info=el('bioPL');
   if(!x.civil)query('deputados/'+id).then(y=>{
@@ -184,19 +204,15 @@ function parliament(base){
   status='Lista consultada na abertura da página';refresh();
  }).catch(()=>{});
 }
-async function news(cache,links,events){
+async function news(cache){
  let items=cache,topic=0;
- const extra=[
- ['Moraes mantém pena de Jair Bolsonaro em decisão sobre dosimetria',events.at(-1).fonte,'2026-12-30T15:21:00-03:00','Poder360',1],
- ['PL e aliados reconhecem o resultado da eleição presidencial',links[3],'2026-10-28T12:00:00Z','g1',2],
- ['Michelle Bolsonaro é eleita para o Senado pelo Distrito Federal',links[1],'2026-10-04T12:00:00Z','O Globo',2],
- ['Congresso derruba veto a mudanças no cálculo das penas',events.find(x=>x.data==='30 abr. 2026').fonte,'2026-04-30T12:00:00Z','Agência Senado',3],
- ['Flávio Bolsonaro questiona resultado da eleição presidencial', 'https://www12.senado.leg.br/tv/programas/noticias-1/2026/10/flavio-bolsonaro-cita-ministro-ao-aventar-possibilidade-de-anulacao-do-resultado-das-eleicoes','2026-10-25T12:00:00Z','TV Senado',4]
- ];
+ const editoriais=(await data('imprensa')).map(n=>[n.titulo,n.fonte,n.data+'T12:00:00Z',new URL(n.fonte).hostname,({'Partidos':2,'Congresso':3,'Eleições':4,'Governo':5})[n.assunto]||1]);
  function draw(){
-  const all=[...extra,...items.map(([t,u,d])=>[t,u,d,'Agência Câmara',/governo|base aliada|oposição/i.test(t)?5:/eleiç|eleitor/i.test(t)?4:/senado|câmara|deputad|congresso|comiss|orçamento/i.test(t)?3:1])].sort((a,b)=>Date.parse(b[2])-Date.parse(a[2]));
+  ferramentas.noticias=[...items,...cache];
+  ferramentas.atualizar?.();
+  const all=[...editoriais.filter(x=>!items.some(a=>a[1]===x[1])),...items.map(([t,u,d])=>[t,u,d,'Agência Câmara',/governo|base aliada|oposição/i.test(t)?5:/eleiç|eleitor/i.test(t)?4:/senado|câmara|deputad|congresso|comiss|orçamento/i.test(t)?3:1])].sort((a,b)=>Date.parse(b[2])-Date.parse(a[2]));
   const shown=topic?all.filter(x=>x[4]===topic||(topic===4&&x[4]===2)||(topic===5&&x[4]===4)):all.slice(0,6);
-  html('manchetes',shown.map(([t,u,d,s])=>`<a target="_blank" rel="noopener" href="${esc(u)}"><span class="tag">${s} · ${new Date(d).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'})}</span><h3>${esc(t)} ↗</h3></a>`).join('')||'Sem notícias recentes para este tema.');
+  html('manchetes',shown.map(([t,u,d,s])=>`<div><a target="_blank" rel="noopener" href="${esc(u)}"><span class="tag">${esc(s)} · ${new Date(d).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'})}</span><h3>${esc(t)} ↗</h3></a>${salvar("noticia:"+u)}</div>`).join('')||'Sem notícias recentes para este tema.');
  }
  tabs('temas',['Destaques','Política nacional','PL','Congresso','Eleições','Governo e oposição'],(_,i)=>{topic=i;draw()});
  el('feed').textContent='Agência Câmara · Arquivo de 30/12/2026 e seleção editorial';
@@ -213,7 +229,7 @@ const ready=[
 Promise.all([data('fotos'),events,data('familia'),data('creditos')]).then(args=>media(...args)).catch(()=>fail('album')),
 data('videos').then(library).catch(()=>fail('filmes')),
 data('bancada').then(parliament).catch(()=>fail('lista')),
-Promise.all([data('noticias'),data('links'),events]).then(args=>news(...args)).catch(()=>fail('manchetes'))];
+data('noticias').then(news).catch(()=>fail('manchetes'))];
 
 const initial=location.hash;
 Promise.all(ready.slice(0,3)).then(()=>{

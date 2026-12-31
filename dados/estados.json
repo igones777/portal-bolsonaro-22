@@ -1,0 +1,1433 @@
+{
+  "AC": {
+    "nome": "Acre",
+    "codigo": "12",
+    "governo": "Mailza Assis",
+    "perfil": "https://pt.wikipedia.org/wiki/Mailza_Assis",
+    "site": "https://www.ac.gov.br/",
+    "senado": [
+      [
+        "Alan Rick",
+        "REPUBLICANOS",
+        "5672"
+      ],
+      [
+        "Marcio Bittar",
+        "PL",
+        "285"
+      ],
+      [
+        "Sérgio Petecão",
+        "PSD",
+        "4560"
+      ]
+    ],
+    "biografias": {
+      "5672": {
+        "nome": "Alan Rick Miranda",
+        "nascimento": "Rio Branco, AC, 1976",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "285": {
+        "nome": "Marcio Miguel Bittar",
+        "nascimento": "Franca, SP, 1963",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "4560": {
+        "nome": "Sérgio de Oliveira Cunha",
+        "nascimento": "Rio Branco, AC, 1960",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "AL": {
+    "nome": "Alagoas",
+    "codigo": "27",
+    "governo": "Marcelo Victor",
+    "perfil": "https://pt.wikipedia.org/wiki/Marcelo_Victor",
+    "site": "https://governo.al.gov.br/",
+    "senado": [
+      [
+        "Dra. Eudócia",
+        "PSDB",
+        "5906"
+      ],
+      [
+        "Renan Calheiros",
+        "MDB",
+        "70"
+      ],
+      [
+        "Renan Filho",
+        "MDB",
+        "5207"
+      ]
+    ],
+    "biografias": {
+      "5906": {
+        "nome": "Eudocia Maria Holanda de Araujo Caldas",
+        "nascimento": "Ibateguara, AL, 1964",
+        "cargo": "1º Suplente",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "70": {
+        "nome": "José Renan Vasconcelos Calheiros",
+        "nascimento": "Murici, AL, 1955",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5207": {
+        "nome": "José Renan Vasconcelos Calheiros Filho",
+        "nascimento": "1979",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      }
+    }
+  },
+  "AP": {
+    "nome": "Amapá",
+    "codigo": "16",
+    "governo": "Clécio Luís",
+    "perfil": "https://pt.wikipedia.org/wiki/Clécio_Luís",
+    "site": "https://portal.ap.gov.br/",
+    "senado": [
+      [
+        "Davi Alcolumbre",
+        "UNIÃO",
+        "3830"
+      ],
+      [
+        "Lucas Barreto",
+        "PSD",
+        "5926"
+      ],
+      [
+        "Randolfe Rodrigues",
+        "PT",
+        "5012"
+      ]
+    ],
+    "biografias": {
+      "3830": {
+        "nome": "David Samuel Alcolumbre Tobelem",
+        "nascimento": "Macapá, AP, 1977",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "5926": {
+        "nome": "Luiz Cantuária Barreto",
+        "nascimento": "1964",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5012": {
+        "nome": "Randolph Frederich Rodrigues Alves",
+        "nascimento": "Garanhuns, PE, 1972",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "AM": {
+    "nome": "Amazonas",
+    "codigo": "13",
+    "governo": "Roberto Cidade",
+    "perfil": "https://pt.wikipedia.org/wiki/Roberto_Cidade",
+    "site": "https://www.amazonas.am.gov.br/",
+    "senado": [
+      [
+        "Eduardo Braga",
+        "MDB",
+        "4994"
+      ],
+      [
+        "Omar Aziz",
+        "PSD",
+        "5525"
+      ],
+      [
+        "Plínio Valério",
+        "PSDB",
+        "5502"
+      ]
+    ],
+    "biografias": {
+      "4994": {
+        "nome": "Carlos Eduardo de Souza Braga",
+        "nascimento": "Belém, PA, 1960",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5525": {
+        "nome": "Omar José Abdel Aziz",
+        "nascimento": "Garça, SP, 1958",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "5502": {
+        "nome": "Francisco Plínio Valério Tomaz",
+        "nascimento": "Eirunepé, AM, 1955",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "BA": {
+    "nome": "Bahia",
+    "codigo": "29",
+    "governo": "Jerônimo Rodrigues",
+    "perfil": "https://pt.wikipedia.org/wiki/Jerônimo_Rodrigues",
+    "site": "https://www.ba.gov.br/",
+    "senado": [
+      [
+        "Angelo Coronel",
+        "REPUBLICANOS",
+        "5967"
+      ],
+      [
+        "Jaques Wagner",
+        "PT",
+        "581"
+      ],
+      [
+        "Otto Alencar",
+        "PSD",
+        "5523"
+      ]
+    ],
+    "biografias": {
+      "5967": {
+        "nome": "Angelo Mario Coronel de Azevedo Martins",
+        "nascimento": "Coração de Maria, BA, 1958",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "581": {
+        "nome": "Jaques Wagner",
+        "nascimento": "Rio de Janeiro, RJ, 1951",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5523": {
+        "nome": "Otto Roberto Mendonça de Alencar",
+        "nascimento": "Ruy Barbosa, BA, 1947",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      }
+    }
+  },
+  "CE": {
+    "nome": "Ceará",
+    "codigo": "23",
+    "governo": "Elmano de Freitas",
+    "perfil": "https://pt.wikipedia.org/wiki/Elmano_de_Freitas",
+    "site": "https://www.ceara.gov.br/",
+    "senado": [
+      [
+        "Camilo Santana",
+        "PT",
+        "6336"
+      ],
+      [
+        "Cid Gomes",
+        "PSB",
+        "5973"
+      ],
+      [
+        "Eduardo Girão",
+        "NOVO",
+        "5976"
+      ]
+    ],
+    "biografias": {
+      "6336": {
+        "nome": "Camilo Sobreira de Santana",
+        "nascimento": "1968",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "5973": {
+        "nome": "Cid Ferreira Gomes",
+        "nascimento": "Sobral, CE, 1963",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5976": {
+        "nome": "Luis Eduardo Grangeiro Girão",
+        "nascimento": "Fortaleza, CE, 1972",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "DF": {
+    "nome": "Distrito Federal",
+    "codigo": "53",
+    "governo": "Celina Leão",
+    "perfil": "https://pt.wikipedia.org/wiki/Celina_Leão",
+    "site": "https://www.df.gov.br/",
+    "senado": [
+      [
+        "Damares Alves",
+        "REPUBLICANOS",
+        "6335"
+      ],
+      [
+        "Izalci Lucas",
+        "PL",
+        "4770"
+      ],
+      [
+        "Leany Lemos",
+        "PSB",
+        "5977"
+      ]
+    ],
+    "biografias": {
+      "6335": {
+        "nome": "Damares Regina Alves",
+        "nascimento": "Paranaguá, PR, 1964",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "4770": {
+        "nome": "Izalci Lucas Ferreira",
+        "nascimento": "Araújos, MG, 1956",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5977": {
+        "nome": "Leany Barreiro de Sousa Lemos",
+        "nascimento": "Brasília, DF, 1970",
+        "cargo": "1º Suplente",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "ES": {
+    "nome": "Espírito Santo",
+    "codigo": "32",
+    "governo": "Ricardo Ferraço",
+    "perfil": "https://pt.wikipedia.org/wiki/Ricardo_Ferraço",
+    "site": "https://www.es.gov.br/",
+    "senado": [
+      [
+        "Fabiano Contarato",
+        "PT",
+        "5953"
+      ],
+      [
+        "Magno Malta",
+        "PL",
+        "631"
+      ],
+      [
+        "Marcos do Val",
+        "AVANTE",
+        "5942"
+      ]
+    ],
+    "biografias": {
+      "5953": {
+        "nome": "Fabiano Contarato",
+        "nascimento": "Nova Venécia, ES, 1966",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "631": {
+        "nome": "Magno Pereira Malta",
+        "nascimento": "Macarani, BA, 1957",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "5942": {
+        "nome": "Marcos Ribeiro do Val",
+        "nascimento": "Vitória, ES, 1971",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "GO": {
+    "nome": "Goiás",
+    "codigo": "52",
+    "governo": "Daniel Vilela",
+    "perfil": "https://pt.wikipedia.org/wiki/Daniel_Vilela",
+    "site": "https://goias.gov.br/",
+    "senado": [
+      [
+        "Jorge Kajuru",
+        "PSB",
+        "5895"
+      ],
+      [
+        "Vanderlan Cardoso",
+        "PSD",
+        "5899"
+      ],
+      [
+        "Wilder Morais",
+        "PL",
+        "5070"
+      ]
+    ],
+    "biografias": {
+      "5895": {
+        "nome": "Jorge Kajuru Reis da Costa Nasser",
+        "nascimento": "Cajuru, SP, 1961",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5899": {
+        "nome": "Vanderlan Vieira Cardoso",
+        "nascimento": "Iporá, GO, 1962",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5070": {
+        "nome": "Wilder Pedro de Morais",
+        "nascimento": "1968",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      }
+    }
+  },
+  "MA": {
+    "nome": "Maranhão",
+    "codigo": "21",
+    "governo": "Carlos Brandão Júnior",
+    "perfil": "https://pt.wikipedia.org/wiki/Carlos_Brandão_(político)",
+    "site": "https://www.ma.gov.br/",
+    "senado": [
+      [
+        "Ana Paula Lobato",
+        "PSB",
+        "6358"
+      ],
+      [
+        "Eliziane Gama",
+        "PSD",
+        "5718"
+      ],
+      [
+        "Weverton",
+        "PDT",
+        "5411"
+      ]
+    ],
+    "biografias": {
+      "6358": {
+        "nome": "Ana Paula Dias Lobato Nova Alves",
+        "nascimento": "Pinheiro, MA, 1984",
+        "cargo": "1º Suplente",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "5718": {
+        "nome": "Eliziane Pereira Gama Melo",
+        "nascimento": "Monção, MA, 1977",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5411": {
+        "nome": "Weverton Rocha Marques de Sousa",
+        "nascimento": "Imperatriz, MA, 1979",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "MT": {
+    "nome": "Mato Grosso",
+    "codigo": "51",
+    "governo": "Otaviano Pivetta",
+    "perfil": "https://pt.wikipedia.org/wiki/Otaviano_Pivetta",
+    "site": "https://www.mt.gov.br/",
+    "senado": [
+      [
+        "Carlos Fávaro",
+        "PSD",
+        "6295"
+      ],
+      [
+        "Jayme Campos",
+        "UNIÃO",
+        "4531"
+      ],
+      [
+        "Wellington Fagundes",
+        "PL",
+        "1173"
+      ]
+    ],
+    "biografias": {
+      "6295": {
+        "nome": "Carlos Henrique Baqueta Fávaro",
+        "nascimento": "1969",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "4531": {
+        "nome": "Jayme Veríssimo de Campos",
+        "nascimento": "1951",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "1173": {
+        "nome": "Wellington Antonio Fagundes",
+        "nascimento": "Rondonópolis, MT, 1957",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      }
+    }
+  },
+  "MS": {
+    "nome": "Mato Grosso do Sul",
+    "codigo": "50",
+    "governo": "Eduardo Riedel",
+    "perfil": "https://pt.wikipedia.org/wiki/Eduardo_Riedel",
+    "site": "https://www.ms.gov.br/",
+    "senado": [
+      [
+        "Nelsinho Trad",
+        "PSD",
+        "5985"
+      ],
+      [
+        "Soraya Thronicke",
+        "PSB",
+        "5988"
+      ],
+      [
+        "Tereza Cristina",
+        "PP",
+        "5736"
+      ]
+    ],
+    "biografias": {
+      "5985": {
+        "nome": "Nelson Trad Filho",
+        "nascimento": "Campo Grande, MS, 1961",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5988": {
+        "nome": "Soraya Vieira Thronicke",
+        "nascimento": "Dourados, MS, 1973",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5736": {
+        "nome": "Tereza Cristina Correa da Costa Dias",
+        "nascimento": "Campo Grande, MS, 1954",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      }
+    }
+  },
+  "MG": {
+    "nome": "Minas Gerais",
+    "codigo": "31",
+    "governo": "Mateus Simões",
+    "perfil": "https://pt.wikipedia.org/wiki/Mateus_Simões",
+    "site": "https://www.mg.gov.br/",
+    "senado": [
+      [
+        "Carlos Viana",
+        "PSD",
+        "5990"
+      ],
+      [
+        "Cleitinho",
+        "REPUBLICANOS",
+        "6337"
+      ],
+      [
+        "Renzo Braz",
+        "PP",
+        "5257"
+      ]
+    ],
+    "biografias": {
+      "5990": {
+        "nome": "Carlos Alberto Dias Viana",
+        "nascimento": "1963",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "6337": {
+        "nome": "Cleiton Gontijo de Azevedo",
+        "nascimento": "Divinópolis, MG, 1982",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "5257": {
+        "nome": "Renzo do Amaral Braz",
+        "nascimento": "Muriaé, MG, 1980",
+        "cargo": "1º Suplente",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "PA": {
+    "nome": "Pará",
+    "codigo": "15",
+    "governo": "Hana Ghassan",
+    "perfil": "https://pt.wikipedia.org/wiki/Hana_Ghassan",
+    "site": "https://www.pa.gov.br/",
+    "senado": [
+      [
+        "Beto Faro",
+        "PT",
+        "4639"
+      ],
+      [
+        "Jader Barbalho",
+        "MDB",
+        "35"
+      ],
+      [
+        "Zequinha Marinho",
+        "PODE",
+        "3806"
+      ]
+    ],
+    "biografias": {
+      "4639": {
+        "nome": "José Roberto Oliveira Faro",
+        "nascimento": "Bujaru, PA, 1969",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "35": {
+        "nome": "Jader Fontenelle Barbalho",
+        "nascimento": "Belém, PA, 1944",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "3806": {
+        "nome": "José da Cruz Marinho",
+        "nascimento": "Araguacema, TO, 1959",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "PB": {
+    "nome": "Paraíba",
+    "codigo": "25",
+    "governo": "Lucas Ribeiro",
+    "perfil": "https://pt.wikipedia.org/wiki/Lucas_Ribeiro_(político)",
+    "site": "https://paraiba.pb.gov.br/",
+    "senado": [
+      [
+        "Daniella Ribeiro",
+        "PP",
+        "5998"
+      ],
+      [
+        "Efraim Filho",
+        "PL",
+        "4642"
+      ],
+      [
+        "Veneziano Vital do Rêgo",
+        "MDB",
+        "5748"
+      ]
+    ],
+    "biografias": {
+      "5998": {
+        "nome": "Daniella Velloso Borges Ribeiro",
+        "nascimento": "Campina Grande, PB, 1972",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "4642": {
+        "nome": "Efraim de Araújo Morais Filho",
+        "nascimento": "João Pessoa, PB, 1979",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "5748": {
+        "nome": "Veneziano Vital do Rêgo Segundo Neto",
+        "nascimento": "Campina Grande, PB, 1970",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "PR": {
+    "nome": "Paraná",
+    "codigo": "41",
+    "governo": "Ratinho Júnior",
+    "perfil": "https://pt.wikipedia.org/wiki/Ratinho_Júnior",
+    "site": "https://www.pr.gov.br/",
+    "senado": [
+      [
+        "Flávio Arns",
+        "PSB",
+        "345"
+      ],
+      [
+        "Oriovisto Guimarães",
+        "PSDB",
+        "5924"
+      ],
+      [
+        "Sergio Moro",
+        "PL",
+        "6331"
+      ]
+    ],
+    "biografias": {
+      "345": {
+        "nome": "Flávio José Arns",
+        "nascimento": "Curitiba, PR, 1950",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5924": {
+        "nome": "Oriovisto Guimaraes",
+        "nascimento": "Batatais, SP, 1945",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "6331": {
+        "nome": "Sergio Fernando Moro",
+        "nascimento": "Maringá, PR, 1972",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      }
+    }
+  },
+  "PE": {
+    "nome": "Pernambuco",
+    "codigo": "26",
+    "governo": "Raquel Lyra",
+    "perfil": "https://pt.wikipedia.org/wiki/Raquel_Lyra",
+    "site": "https://www.pe.gov.br/",
+    "senado": [
+      [
+        "Fernando Dueire",
+        "PSD",
+        "5917"
+      ],
+      [
+        "Humberto Costa",
+        "PT",
+        "5008"
+      ],
+      [
+        "Teresa Leitão",
+        "PT",
+        "6338"
+      ]
+    ],
+    "biografias": {
+      "5917": {
+        "nome": "Fernando Antonio Caminha Dueire",
+        "nascimento": "Recife, PE, 1959",
+        "cargo": "1º Suplente",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5008": {
+        "nome": "Humberto Sérgio Costa Lima",
+        "nascimento": "Campinas, SP, 1957",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "6338": {
+        "nome": "Maria Teresa Leitão de Melo",
+        "nascimento": "Recife, PE, 1951",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      }
+    }
+  },
+  "PI": {
+    "nome": "Piauí",
+    "codigo": "22",
+    "governo": "Rafael Fonteles",
+    "perfil": "https://pt.wikipedia.org/wiki/Rafael_Fonteles",
+    "site": "https://www.pi.gov.br/",
+    "senado": [
+      [
+        "Ciro Nogueira",
+        "PP",
+        "739"
+      ],
+      [
+        "Jussara Lima",
+        "PSD",
+        "6369"
+      ],
+      [
+        "Marcelo Castro",
+        "MDB",
+        "742"
+      ]
+    ],
+    "biografias": {
+      "739": {
+        "nome": "Ciro Nogueira Lima Filho",
+        "nascimento": "Teresina, PI, 1968",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "6369": {
+        "nome": "Antônia Jussara Gomes Alves Sousa Lima",
+        "nascimento": "Fronteiras, PI, 1960",
+        "cargo": "1º Suplente",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "742": {
+        "nome": "Marcelo Costa e Castro",
+        "nascimento": "São Raimundo Nonato, PI, 1950",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "RJ": {
+    "nome": "Rio de Janeiro",
+    "codigo": "33",
+    "governo": "Ricardo Couto (interino)",
+    "perfil": "https://pt.wikipedia.org/wiki/Ricardo_Couto_de_Castro",
+    "site": "https://www.rj.gov.br/",
+    "senado": [
+      [
+        "Carlos Portinho",
+        "PL",
+        "5936"
+      ],
+      [
+        "Flávio Bolsonaro",
+        "PL",
+        "5894"
+      ],
+      [
+        "Romário",
+        "S/Partido",
+        "5322"
+      ]
+    ],
+    "biografias": {
+      "5936": {
+        "nome": "Carlos Francisco Portinho",
+        "nascimento": "Rio de Janeiro, RJ, 1973",
+        "cargo": "1º Suplente",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5894": {
+        "nome": "Flávio Nantes Bolsonaro",
+        "nascimento": "Resende, RJ, 1981",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5322": {
+        "nome": "Romario de Souza Faria",
+        "nascimento": "Rio de Janeiro, RJ, 1966",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      }
+    }
+  },
+  "RN": {
+    "nome": "Rio Grande do Norte",
+    "codigo": "24",
+    "governo": "Fátima Bezerra",
+    "perfil": "https://pt.wikipedia.org/wiki/Fátima_Bezerra",
+    "site": "https://www.rn.gov.br/",
+    "senado": [
+      [
+        "Rogerio Marinho",
+        "PL",
+        "4694"
+      ],
+      [
+        "Styvenson Valentim",
+        "PODE",
+        "5959"
+      ],
+      [
+        "Zenaide Maia",
+        "PSD",
+        "5783"
+      ]
+    ],
+    "biografias": {
+      "4694": {
+        "nome": "Rogério Simonetti Marinho",
+        "nascimento": "Natal, RN, 1963",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "5959": {
+        "nome": "Eann Styvenson Valentim Mendes",
+        "nascimento": "Rio Branco, AC, 1977",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5783": {
+        "nome": "Zenaide Maia Calado Pereira dos Santos",
+        "nascimento": "Brejo do Cruz, PB, 1954",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "RS": {
+    "nome": "Rio Grande do Sul",
+    "codigo": "43",
+    "governo": "Eduardo Leite",
+    "perfil": "https://pt.wikipedia.org/wiki/Eduardo_Leite",
+    "site": "https://www.rs.gov.br/",
+    "senado": [
+      [
+        "Hamilton Mourão",
+        "REPUBLICANOS",
+        "6341"
+      ],
+      [
+        "Luis Carlos Heinze",
+        "PP",
+        "1186"
+      ],
+      [
+        "Paulo Paim",
+        "PT",
+        "825"
+      ]
+    ],
+    "biografias": {
+      "6341": {
+        "nome": "Antonio Hamilton Martins Mourão",
+        "nascimento": "Porto Alegre, RS, 1953",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "1186": {
+        "nome": "Luis Carlos Heinze",
+        "nascimento": "Candelária, RS, 1950",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "825": {
+        "nome": "Paulo Renato Paim",
+        "nascimento": "Caxias do Sul, RS, 1950",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "RO": {
+    "nome": "Rondônia",
+    "codigo": "11",
+    "governo": "Marcos Rocha",
+    "perfil": "https://pt.wikipedia.org/wiki/Marcos_Rocha_(político)",
+    "site": "https://rondonia.ro.gov.br/",
+    "senado": [
+      [
+        "Confúcio Moura",
+        "MDB",
+        "475"
+      ],
+      [
+        "Jaime Bagattoli",
+        "PL",
+        "6340"
+      ],
+      [
+        "Marcos Rogério",
+        "PL",
+        "5422"
+      ]
+    ],
+    "biografias": {
+      "475": {
+        "nome": "Confúcio Aires Moura",
+        "nascimento": "Dianópolis, TO, 1948",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "6340": {
+        "nome": "Jaime Maximino Bagattoli",
+        "nascimento": "Presidente Getúlio, SC, 1961",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "5422": {
+        "nome": "Marcos Rogério da Silva Brito",
+        "nascimento": "1978",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "RR": {
+    "nome": "Roraima",
+    "codigo": "14",
+    "governo": "Soldado Sampaio (interino)",
+    "perfil": "https://pt.wikipedia.org/wiki/Soldado_Sampaio",
+    "site": "https://portal.rr.gov.br/",
+    "senado": [
+      [
+        "Chico Rodrigues",
+        "PSB",
+        "470"
+      ],
+      [
+        "Dr. Hiran",
+        "PP",
+        "5793"
+      ],
+      [
+        "Roberta Acioly",
+        "REPUBLICANOS",
+        "6025"
+      ]
+    ],
+    "biografias": {
+      "470": {
+        "nome": "Francisco de Assis Rodrigues",
+        "nascimento": "Recife, PE, 1951",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5793": {
+        "nome": "Hiran Manuel Gonçalves da Silva",
+        "nascimento": "Tefé, AM, 1957",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "6025": {
+        "nome": "Roberta Leontina Xisto Acioly",
+        "nascimento": "Santo André, SP, 1978",
+        "cargo": "1º Suplente",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "SC": {
+    "nome": "Santa Catarina",
+    "codigo": "42",
+    "governo": "Jorginho Mello",
+    "perfil": "https://pt.wikipedia.org/wiki/Jorginho_Mello",
+    "site": "https://www.sc.gov.br/",
+    "senado": [
+      [
+        "Esperidião Amin",
+        "PP",
+        "22"
+      ],
+      [
+        "Ivete da Silveira",
+        "MDB",
+        "6010"
+      ],
+      [
+        "Jorge Seif",
+        "PL",
+        "6342"
+      ]
+    ],
+    "biografias": {
+      "22": {
+        "nome": "Esperidião Amin Helou Filho",
+        "nascimento": "Florianópolis, SC, 1947",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "6010": {
+        "nome": "Ivete Marli Appel da Silveira",
+        "nascimento": "Brusque, SC, 1943",
+        "cargo": "1º Suplente",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "6342": {
+        "nome": "Jorge Seif Júnior",
+        "nascimento": "Rio de Janeiro, RJ, 1977",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      }
+    }
+  },
+  "SP": {
+    "nome": "São Paulo",
+    "codigo": "35",
+    "governo": "Tarcísio de Freitas",
+    "perfil": "https://pt.wikipedia.org/wiki/Tarcísio_de_Freitas",
+    "site": "https://www.sp.gov.br/",
+    "senado": [
+      [
+        "Astronauta Marcos Pontes",
+        "PL",
+        "6009"
+      ],
+      [
+        "Giordano",
+        "PODE",
+        "6008"
+      ],
+      [
+        "Mara Gabrilli",
+        "PSD",
+        "5376"
+      ]
+    ],
+    "biografias": {
+      "6009": {
+        "nome": "Marcos Cesar Pontes",
+        "nascimento": "Bauru, SP, 1963",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "6008": {
+        "nome": "Alexandre Luiz Giordano",
+        "nascimento": "São Paulo, SP, 1973",
+        "cargo": "1º Suplente",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5376": {
+        "nome": "Mara Cristina Gabrilli",
+        "nascimento": "São Paulo, SP, 1967",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "SE": {
+    "nome": "Sergipe",
+    "codigo": "28",
+    "governo": "Fábio Mitidieri",
+    "perfil": "https://pt.wikipedia.org/wiki/Fábio_Mitidieri",
+    "site": "https://www.se.gov.br/",
+    "senado": [
+      [
+        "Alessandro Vieira",
+        "MDB",
+        "5982"
+      ],
+      [
+        "Laércio Oliveira",
+        "PP",
+        "4811"
+      ],
+      [
+        "Rogério Carvalho",
+        "PT",
+        "5352"
+      ]
+    ],
+    "biografias": {
+      "5982": {
+        "nome": "Alessandro Vieira",
+        "nascimento": "Passo Fundo, RS, 1975",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "4811": {
+        "nome": "Laércio José de Oliveira",
+        "nascimento": "Recife, PE, 1959",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      },
+      "5352": {
+        "nome": "Rogério Carvalho Santos",
+        "nascimento": "Aracaju, SE, 1968",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      }
+    }
+  },
+  "TO": {
+    "nome": "Tocantins",
+    "codigo": "17",
+    "governo": "Wanderlei Barbosa",
+    "perfil": "https://pt.wikipedia.org/wiki/Wanderlei_Barbosa",
+    "site": "https://www.to.gov.br/",
+    "senado": [
+      [
+        "Eduardo Gomes",
+        "PL",
+        "3777"
+      ],
+      [
+        "Irajá",
+        "PSD",
+        "5385"
+      ],
+      [
+        "Professora Dorinha Seabra",
+        "UNIÃO",
+        "5386"
+      ]
+    ],
+    "biografias": {
+      "3777": {
+        "nome": "Carlos Eduardo Torres Gomes",
+        "nascimento": "Estância, SE, 1966",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5385": {
+        "nome": "Irajá Silvestre Filho",
+        "nascimento": "Goiânia, GO, 1983",
+        "cargo": "Titular",
+        "legislaturas": [
+          "56",
+          "57"
+        ]
+      },
+      "5386": {
+        "nome": "Maria Auxiliadora Seabra Rezende",
+        "nascimento": "Goiânia, GO, 1964",
+        "cargo": "Titular",
+        "legislaturas": [
+          "57",
+          "58"
+        ]
+      }
+    }
+  }
+}

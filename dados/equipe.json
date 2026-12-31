@@ -1,0 +1,392 @@
+[
+  {
+    "titulo": "Hamilton Mourão",
+    "descricao": "Vice-Presidência",
+    "data": "2019-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Governo_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Onyx Lorenzoni",
+    "descricao": "Casa Civil",
+    "data": "2019-2020",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Walter Braga Netto",
+    "descricao": "Casa Civil",
+    "data": "2020-2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Luiz Eduardo Ramos",
+    "descricao": "Casa Civil",
+    "data": "2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Ciro Nogueira",
+    "descricao": "Casa Civil",
+    "data": "2021-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Paulo Guedes",
+    "descricao": "Economia",
+    "data": "2019-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Onyx Lorenzoni",
+    "descricao": "Trabalho e Previdência",
+    "data": "2021-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "José Carlos Oliveira",
+    "descricao": "Trabalho e Previdência",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Marcos Pontes",
+    "descricao": "Ciência e Tecnologia",
+    "data": "2019-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Paulo Alvim",
+    "descricao": "Ciência e Tecnologia",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Fábio Faria",
+    "descricao": "Comunicações",
+    "data": "2020-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Maria Estella Dantas (interina)",
+    "descricao": "Comunicações",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Sergio Moro",
+    "descricao": "Justiça e Segurança Pública",
+    "data": "2019-2020",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "André Mendonça",
+    "descricao": "Justiça e Segurança Pública",
+    "data": "2020-2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Anderson Torres",
+    "descricao": "Justiça e Segurança Pública",
+    "data": "2021-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Tereza Cristina",
+    "descricao": "Agricultura",
+    "data": "2019-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Marcos Montes",
+    "descricao": "Agricultura",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Augusto Heleno",
+    "descricao": "Gabinete de Segurança Institucional",
+    "data": "2019-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Fernando Azevedo e Silva",
+    "descricao": "Defesa",
+    "data": "2019-2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Walter Braga Netto",
+    "descricao": "Defesa",
+    "data": "2021-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Paulo Sérgio Nogueira",
+    "descricao": "Defesa",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Ernesto Araújo",
+    "descricao": "Relações Exteriores",
+    "data": "2019-2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Carlos França",
+    "descricao": "Relações Exteriores",
+    "data": "2021-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Wagner Rosário",
+    "descricao": "Controladoria-Geral da União",
+    "data": "2019-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Luiz Henrique Mandetta",
+    "descricao": "Saúde",
+    "data": "2019-2020",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Nelson Teich",
+    "descricao": "Saúde",
+    "data": "2020",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Eduardo Pazuello",
+    "descricao": "Saúde",
+    "data": "2020-2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Marcelo Queiroga",
+    "descricao": "Saúde",
+    "data": "2021-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "André Mendonça",
+    "descricao": "Advocacia-Geral da União",
+    "data": "2019-2020",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "José Levi Mello",
+    "descricao": "Advocacia-Geral da União",
+    "data": "2020-2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "André Mendonça",
+    "descricao": "Advocacia-Geral da União",
+    "data": "2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Bruno Bianco",
+    "descricao": "Advocacia-Geral da União",
+    "data": "2021-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Gustavo Bebianno",
+    "descricao": "Secretaria-Geral da Presidência",
+    "data": "2019",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Floriano Peixoto",
+    "descricao": "Secretaria-Geral da Presidência",
+    "data": "2019",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Jorge Oliveira",
+    "descricao": "Secretaria-Geral da Presidência",
+    "data": "2019-2020",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Pedro Cesar Sousa (interino)",
+    "descricao": "Secretaria-Geral da Presidência",
+    "data": "2020-2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Onyx Lorenzoni",
+    "descricao": "Secretaria-Geral da Presidência",
+    "data": "2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Luiz Eduardo Ramos",
+    "descricao": "Secretaria-Geral da Presidência",
+    "data": "2021-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Ricardo Vélez Rodríguez",
+    "descricao": "Educação",
+    "data": "2019",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Abraham Weintraub",
+    "descricao": "Educação",
+    "data": "2019-2020",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Antonio Paulo Vogel (interino)",
+    "descricao": "Educação",
+    "data": "2020",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Milton Ribeiro",
+    "descricao": "Educação",
+    "data": "2020-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Victor Godoy Veiga",
+    "descricao": "Educação",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Carlos Alberto dos Santos Cruz",
+    "descricao": "Secretaria de Governo",
+    "data": "2019",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Luiz Eduardo Ramos",
+    "descricao": "Secretaria de Governo",
+    "data": "2019-2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Flávia Arruda",
+    "descricao": "Secretaria de Governo",
+    "data": "2021-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Célio Faria",
+    "descricao": "Secretaria de Governo",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Tarcísio de Freitas",
+    "descricao": "Infraestrutura",
+    "data": "2019-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Marcelo Sampaio",
+    "descricao": "Infraestrutura",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Gustavo Canuto",
+    "descricao": "Desenvolvimento Regional",
+    "data": "2019-2020",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Rogério Marinho",
+    "descricao": "Desenvolvimento Regional",
+    "data": "2020-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Daniel Ferreira",
+    "descricao": "Desenvolvimento Regional",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Osmar Terra",
+    "descricao": "Cidadania",
+    "data": "2019-2020",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Onyx Lorenzoni",
+    "descricao": "Cidadania",
+    "data": "2020-2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "João Roma",
+    "descricao": "Cidadania",
+    "data": "2021-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Ronaldo Vieira Bento",
+    "descricao": "Cidadania",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Marcelo Álvaro Antônio",
+    "descricao": "Turismo",
+    "data": "2019-2020",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Gilson Machado Neto",
+    "descricao": "Turismo",
+    "data": "2020-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Carlos Brito",
+    "descricao": "Turismo",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Bento Albuquerque",
+    "descricao": "Minas e Energia",
+    "data": "2019-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Adolfo Sachsida",
+    "descricao": "Minas e Energia",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Damares Alves",
+    "descricao": "Mulher, Família e Direitos Humanos",
+    "data": "2019-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Cristiane Britto",
+    "descricao": "Mulher, Família e Direitos Humanos",
+    "data": "2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Ricardo Salles",
+    "descricao": "Meio Ambiente",
+    "data": "2019-2021",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  },
+  {
+    "titulo": "Joaquim Leite",
+    "descricao": "Meio Ambiente",
+    "data": "2021-2022",
+    "fonte": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Jair_Bolsonaro"
+  }
+]
