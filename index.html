@@ -47,6 +47,22 @@ header{height:70px}.brand{font-size:18px}.brand svg{width:30px}nav{font-size:13p
 section{grid-template-columns:100%;gap:40px;padding-block:42px}h1{font-size:17vw;margin:22px 0}figure{width:88%;justify-self:end}.seal{width:83px;left:-35px}
 summary{display:grid;grid-template-columns:1fr auto;gap:9px}summary b{grid-column:1/-1}details p{margin-left:0}p{font-size:16px}article{padding-block:44px}}
 @media(max-width:440px){header{height:auto;flex-direction:column;padding-block:16px;gap:15px}nav{gap:6vw}nav a:first-child{display:inline}.brand{font-size:21px}}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .cta,.cta span,summary::after{transition:transform .24s ease,background-color .24s,color .24s}
+  .cta:hover span{transform:translateY(4px)}
+  .cta:active{transform:scale(.96)}
+  summary::after{color:#f6cf64}
+  details[open] summary::after{content:'+';transform:rotate(45deg)}
+  @supports (interpolate-size:allow-keywords) and selector(details::details-content){
+    details{interpolate-size:allow-keywords}
+    details::details-content{
+      display:flow-root;overflow:clip;height:0;opacity:0;
+      transition:height .36s cubic-bezier(.22,.75,.25,1),opacity .28s,content-visibility .36s allow-discrete
+    }
+    details[open]::details-content{height:auto;opacity:1}
+  }
+}
 </style>
 <header id="inicio"><a class="brand" href="#inicio"><svg width="43" height="32" viewBox="0 0 44 32" aria-hidden="true"><rect width="44" height="32" rx="3" fill="#12533f"/><path fill="#f5cf59" d="M3 16 22 3 41 16 22 29Z"/><circle cx="22" cy="16" r="8" fill="#143a50"/><path d="M15 13Q22 12 29 19" stroke="white" fill="none"/></svg>Portal Bolsonaro 22</a>
 <nav><a href="#bio">Biografia</a><a href="#tempo">Linha do tempo</a><a href="#fontes">Fontes</a></nav></header>
