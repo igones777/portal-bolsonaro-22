@@ -3,7 +3,7 @@ set -eu
 cd "$(dirname "$0")"
 gh auth status
 owner=$(gh api user --jq .login)
-repo="$owner/historia-bolsonaro"
+repo="$owner/portal-bolsonaro-22"
 if [ ! -d .git ]; then
   git init -b main
   git add index.html retrato.jpg README.md publicar.sh .nojekyll
