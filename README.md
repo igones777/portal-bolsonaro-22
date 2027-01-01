@@ -1,5 +1,7 @@
 # Portal Bolsonaro 22 — Jair Bolsonaro
 
+**[Acessar o Portal Bolsonaro 22](https://igones777.github.io/portal-bolsonaro-22/)**
+
 ## Visão geral do projeto — Igones
 
 Portal editorial independente em HTML, CSS e JavaScript, com capítulos, galeria e dados estruturados em JSON.
@@ -16,8 +18,6 @@ Para testar, execute `python -m http.server 8000` e visite http://localhost:8000
 - Em `dados/videos.json`, informe a data ISO, canal, título, descrição e fonte. Para YouTube, inclua apenas o ID em youtube. Para os outros serviços, deixe youtube vazio e indique a miniatura externa. O tipo Eleitoral alimenta o Arquivo de Debates. Nenhum vídeo é hospedado neste repositório.
 - Atualize `dados/familia.json`, os créditos e as referências ao rever os perfis. Revise as manchetes editoriais em dados/imprensa.json. A página tenta consultar o RSS da Agência Câmara e os Dados Abertos da Câmara em cada visita. Se a rede bloquear essas consultas, mantém as cópias datadas da edição de 30/12/2026.
 - O cadastro em `dados/bancada.json` usa o endpoint deputados com siglaPartido=PL e os campos públicos dos perfis individuais. Omitimos documentos pessoais. Os retratos vêm da Câmara. As proposições usam idDeputadoAutor e podem ter coautores. A consulta não representa toda a atividade parlamentar. Para atualizar a cópia, revise as fichas e as fotos locais e ajuste a data exibida.
-
-[Acessar o Portal Bolsonaro 22](https://igones777.github.io/portal-bolsonaro-22/)
 
 ## Atualizações
 
