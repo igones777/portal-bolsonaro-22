@@ -1,5 +1,10 @@
 # Portal Bolsonaro 22 — Jair Bolsonaro
 
+## Visão geral do projeto — Igones
+
+Portal editorial independente em HTML, CSS e JavaScript, com capítulos, galeria e dados estruturados em JSON.
+
+
 Portal independente em HTML, CSS e JavaScript. A capa, os sete capítulos originais e as transições permanecem em index.html. As novas seções usam portal.js, portal.css e os arquivos em dados/.
 
 Para testar, execute `python -m http.server 8000` e visite http://localhost:8000. O carregamento de JSON requer um servidor HTTP. Rode `python validar.py` para conferir IDs, fotos e estrutura dos registros. Confira também os links e as permissões de incorporação no navegador.
